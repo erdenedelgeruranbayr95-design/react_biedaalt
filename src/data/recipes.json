@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "avocado-toast",
+    "title": "Авокадо талх",
+    "description": "Шарсан хөх тарианы талх дээр авокадо, өндөг, цэцгийн дайвартай.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 10,
+    "calories": 320,
+    "servings": 1,
+    "emoji": "🥑",
+    "color": "from-green-200 to-emerald-100",
+    "tags": [
+      "Цагаан хоолтон",
+      "Эрчим хүч",
+      "Витамин"
+    ],
+    "ingredients": [
+      "1 ширхэг хөх тарианы талх",
+      "½ боловсорсон авокадо",
+      "1 өндөг",
+      "Лимоны шүүс — 1 тбсп",
+      "Давс, перц",
+      "Чили хушуу — амтлагдахаар"
+    ],
+    "steps": [
+      "Талхаа алтан шар өнгөтэй болтол шарна.",
+      "Авокадогоо гүнзгийрүүлэн нухаж лимоны шүүс, давс перц нэмнэ.",
+      "Өндөгийг pochée аргаар буцалгана.",
+      "Талх дээрээ авокадо түрхэж, өндөгөө дээр нь тавина.",
+      "Чили хушуугаар чимэглэн дарж нэмнэ."
+    ],
+    "nutrition": {
+      "protein": 14,
+      "carbs": 28,
+      "fat": 18,
+      "fiber": 9
+    }
+  },
+  {
+    "id": "greek-salad",
+    "title": "Грекийн салат",
+    "description": "Сонгино, өргөст хэмх, помидор, олив, фета бяслагтай салат.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 15,
+    "calories": 280,
+    "servings": 2,
+    "emoji": "🥗",
+    "color": "from-emerald-200 to-lime-100",
+    "tags": [
+      "Цагаан хоолтон",
+      "Газар дундын тэнгис"
+    ],
+    "ingredients": [
+      "2 ширхэг помидор",
+      "1 өргөст хэмх",
+      "½ улаан сонгино",
+      "100 гр фета бяслаг",
+      "Хар олив — 50 гр",
+      "Чидун жимсний тос — 2 тбсп",
+      "Орегано, давс"
+    ],
+    "steps": [
+      "Хүнсний ногоогоо том ширхэгээр хэрчинэ.",
+      "Сонгиног нимгэн зүсэж бүгдийг нь нэгтгэнэ.",
+      "Дээр нь олив, фета бяслаг тавина.",
+      "Чидун тосоо асгаж орегано, давсаар амтлагана."
+    ],
+    "nutrition": {
+      "protein": 9,
+      "carbs": 14,
+      "fat": 22,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "buddha-bowl",
+    "title": "Будда аяга",
+    "description": "Quinoa, шарсан ногоо, авокадо, тахианы махтай тэнцвэртэй аяга.",
+    "category": "Үдийн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 35,
+    "calories": 520,
+    "servings": 1,
+    "emoji": "🍱",
+    "color": "from-amber-200 to-orange-100",
+    "tags": [
+      "Уураг",
+      "Тэнцвэртэй"
+    ],
+    "ingredients": [
+      "100 гр quinoa",
+      "150 гр тахианы хөхний мах",
+      "½ авокадо",
+      "1 шарсан амтлуу төмс",
+      "Бууцай — 50 гр",
+      "Хумх — 1 тбсп",
+      "Тахини сүүлэн жигнүүр"
+    ],
+    "steps": [
+      "Quinoa-г 15 минут буцалгана.",
+      "Тахианы махаа давс перцээр амтлан хайруулна.",
+      "Амтлуу төмсийг 25 минут шарна.",
+      "Аяганд бүх найрлагаа байрлуулж тахини жигнүүрээр асгана."
+    ],
+    "nutrition": {
+      "protein": 38,
+      "carbs": 48,
+      "fat": 18,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "salmon-veggies",
+    "title": "Хайруулсан загас ногоотой",
+    "description": "Лимоны амттай хайруулсан хулд загас, ногоон ногоотой.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 25,
+    "calories": 450,
+    "servings": 2,
+    "emoji": "🐟",
+    "color": "from-rose-200 to-pink-100",
+    "tags": [
+      "Омега-3",
+      "Уураг"
+    ],
+    "ingredients": [
+      "2 ширхэг хулд загасны хэрчим",
+      "Лимоны шүүс — 2 тбсп",
+      "Брокколи — 200 гр",
+      "Цуйван — 200 гр",
+      "Сармис — 2 шүд",
+      "Чидун тос, давс"
+    ],
+    "steps": [
+      "Зууханд 200°C-т 15 минут хайруулна.",
+      "Ногоогоо сармистай 8 минут чанана.",
+      "Лимон, тосоор амталж, тавагт байрлуулна."
+    ],
+    "nutrition": {
+      "protein": 42,
+      "carbs": 18,
+      "fat": 22,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "smoothie-bowl",
+    "title": "Жимсний smoothie аяга",
+    "description": "Гүзээлзгэнэ, банана, гранола, шинэс үртэй өглөөний аяга.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 8,
+    "calories": 380,
+    "servings": 1,
+    "emoji": "🍓",
+    "color": "from-pink-200 to-fuchsia-100",
+    "tags": [
+      "Жимс",
+      "Эрчим хүч",
+      "Антиоксидант"
+    ],
+    "ingredients": [
+      "1 хөлдөөсөн банана",
+      "150 гр гүзээлзгэнэ",
+      "100 мл бугын сүү",
+      "Гранола — 30 гр",
+      "Чиа үр — 1 тбсп",
+      "Зөгийн бал — 1 цай"
+    ],
+    "steps": [
+      "Жимс, сүүгээ blender-т хийж нухна.",
+      "Аяганд асгана.",
+      "Дээр нь гранола, чиа үр, зөгийн бал нэмнэ."
+    ],
+    "nutrition": {
+      "protein": 12,
+      "carbs": 62,
+      "fat": 8,
+      "fiber": 9
+    }
+  },
+  {
+    "id": "chicken-quinoa",
+    "title": "Тахиа quinoa-той",
+    "description": "Тэнцвэртэй уураг, нарийн нүүрс ус агуулсан энгийн оройн хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 30,
+    "calories": 480,
+    "servings": 2,
+    "emoji": "🍗",
+    "color": "from-yellow-200 to-amber-100",
+    "tags": [
+      "Уураг",
+      "Спортын хоол"
+    ],
+    "ingredients": [
+      "300 гр тахианы хөхний мах",
+      "150 гр quinoa",
+      "Брокколи — 200 гр",
+      "Лимон, сармис",
+      "Олив тос, давс перц"
+    ],
+    "steps": [
+      "Quinoa-г 15 минут чанана.",
+      "Тахианы махыг хайруулагт амталж 8 минут хайруулна.",
+      "Брокколиг 5 минут буцалгана.",
+      "Бүгдийг нь нэгтгэн лимоны шүүсээр амтлана."
+    ],
+    "nutrition": {
+      "protein": 48,
+      "carbs": 42,
+      "fat": 14,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "oatmeal-berries",
+    "title": "Овосны будаа жимстэй",
+    "description": "Сүү, жимс, шар буурцагтай нийлүүлсэн дулаан өглөөний хоол.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 12,
+    "calories": 340,
+    "servings": 1,
+    "emoji": "🥣",
+    "color": "from-orange-200 to-yellow-100",
+    "tags": [
+      "Эрчим хүч",
+      "Утаслаг"
+    ],
+    "ingredients": [
+      "50 гр овос",
+      "200 мл сүү",
+      "Bluberries — 50 гр",
+      "Бал — 1 цай",
+      "Шарилж — 10 гр"
+    ],
+    "steps": [
+      "Овосыг сүүтэй 8 минут чанана.",
+      "Аяганд асгаж жимс, бал, шарилжаар чимэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 12,
+      "carbs": 56,
+      "fat": 9,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "energy-balls",
+    "title": "Эрчим хүчний бөмбөлөг",
+    "description": "Огноо, самар, шоколадтай хөргөгчинд хадгалж болох зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 15,
+    "calories": 120,
+    "servings": 8,
+    "emoji": "🍪",
+    "color": "from-stone-200 to-amber-100",
+    "tags": [
+      "Vegan",
+      "Энергийн зууш"
+    ],
+    "ingredients": [
+      "200 гр огноо",
+      "100 гр бүйлс",
+      "30 гр какао",
+      "30 гр кокос",
+      "Бал — 1 тбсп"
+    ],
+    "steps": [
+      "Огноог 10 минут халуун усанд дэвтээнэ.",
+      "Бүх найрлагыг blender-т хийнэ.",
+      "Жижиг бөмбөлөг хийгээд кокосоор бүрнэ.",
+      "Хөргөгчинд 30 минут хадгална."
+    ],
+    "nutrition": {
+      "protein": 3,
+      "carbs": 18,
+      "fat": 5,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "yogurt-parfait",
+    "title": "Иогурт парфе",
+    "description": "Грек иогурт, жимс, гранолагаар хийсэн давхаргат амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 5,
+    "calories": 250,
+    "servings": 1,
+    "emoji": "🍨",
+    "color": "from-violet-200 to-pink-100",
+    "tags": [
+      "Кальци",
+      "Чихэргүй"
+    ],
+    "ingredients": [
+      "200 гр Грек иогурт",
+      "Гранола — 40 гр",
+      "Жимс — 80 гр",
+      "Бал — 1 цай"
+    ],
+    "steps": [
+      "Аяганы ёроолд иогурт давхарлана.",
+      "Дээр нь гранола, жимс нэмнэ.",
+      "Дахин давхарлаж балаар чимэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 18,
+      "carbs": 32,
+      "fat": 6,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "egg-veggie-wrap",
+    "title": "Өндөгтэй ногооны wrap",
+    "description": "Өндөг, бууцай, авокадотой хөнгөн өглөөний wrap.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 12,
+    "calories": 360,
+    "servings": 1,
+    "emoji": "🌯",
+    "color": "from-lime-200 to-green-100",
+    "tags": [
+      "Уураг",
+      "Хурдан"
+    ],
+    "ingredients": [
+      "2 өндөг",
+      "1 бүхэл үрийн tortilla",
+      "Бууцай 40 гр",
+      "Авокадо 1/4"
+    ],
+    "steps": [
+      "Өндгөө шарж бэлдэнэ.",
+      "Tortilla дээр ногоогоо өрнө.",
+      "Өндгөө хийж орооно."
+    ],
+    "nutrition": {
+      "protein": 19,
+      "carbs": 31,
+      "fat": 15,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "chia-pudding",
+    "title": "Чиа пуддинг",
+    "description": "Чиа үр, сүү, жимстэй хялбар өглөөний хоол.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 6,
+    "calories": 290,
+    "servings": 1,
+    "emoji": "🥣",
+    "color": "from-sky-200 to-cyan-100",
+    "tags": [
+      "Омега-3",
+      "Утаслаг"
+    ],
+    "ingredients": [
+      "Чиа үр 3 тбсп",
+      "Сүү 180 мл",
+      "Гадил 1/2",
+      "Жимс 50 гр"
+    ],
+    "steps": [
+      "Чиагаа сүүнд хутгана.",
+      "15-20 минут амраана.",
+      "Жимсээр чимэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 10,
+      "carbs": 27,
+      "fat": 13,
+      "fiber": 11
+    }
+  },
+  {
+    "id": "cottage-toast",
+    "title": "Бяслагтай шарсан талх",
+    "description": "Коттеж бяслаг, улаан лоольтой тэжээллэг өглөөний хоол.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 8,
+    "calories": 310,
+    "servings": 1,
+    "emoji": "🍞",
+    "color": "from-orange-200 to-amber-100",
+    "tags": [
+      "Кальци",
+      "Уураг"
+    ],
+    "ingredients": [
+      "2 зүсэм талх",
+      "Коттеж бяслаг 80 гр",
+      "Улаан лооль 1",
+      "Ногоон гоньд"
+    ],
+    "steps": [
+      "Талхаа шарна.",
+      "Бяслагаа түрхэнэ.",
+      "Улаан лооль нэмээд амтална."
+    ],
+    "nutrition": {
+      "protein": 17,
+      "carbs": 34,
+      "fat": 9,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "banana-pancake",
+    "title": "Бананатай pancake",
+    "description": "Овос, бананатай чихэр багатай pancake.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 20,
+    "calories": 390,
+    "servings": 2,
+    "emoji": "🥞",
+    "color": "from-yellow-200 to-orange-100",
+    "tags": [
+      "Эрчим хүч",
+      "Хүүхдэд"
+    ],
+    "ingredients": [
+      "Овос 70 гр",
+      "Банана 1",
+      "Өндөг 1",
+      "Сүү 120 мл"
+    ],
+    "steps": [
+      "Зуурмагаа blender-д холино.",
+      "Хайруулын тавганд шарна.",
+      "Жимстэйгээр өгнө."
+    ],
+    "nutrition": {
+      "protein": 14,
+      "carbs": 55,
+      "fat": 10,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "mushroom-omelette",
+    "title": "Мөөгтэй омлет",
+    "description": "Мөөг, бууцайтай уураг ихтэй омлет.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 14,
+    "calories": 300,
+    "servings": 1,
+    "emoji": "🍳",
+    "color": "from-amber-200 to-lime-100",
+    "tags": [
+      "Уураг",
+      "Кето"
+    ],
+    "ingredients": [
+      "2 өндөг",
+      "Мөөг 80 гр",
+      "Бууцай 30 гр",
+      "Олив тос 1 цай"
+    ],
+    "steps": [
+      "Мөөгөө бага зэрэг хуурна.",
+      "Өндгөө нэмж болгоно.",
+      "Бууцай нэмээд нугална."
+    ],
+    "nutrition": {
+      "protein": 18,
+      "carbs": 8,
+      "fat": 20,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "peanut-oat-jar",
+    "title": "Самартай овосны jar",
+    "description": "Шөнө дэвтээсэн овосыг самрын тос, жимстэй хослуулсан.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 5,
+    "calories": 410,
+    "servings": 1,
+    "emoji": "🥜",
+    "color": "from-stone-200 to-yellow-100",
+    "tags": [
+      "Meal prep",
+      "Эрчим хүч"
+    ],
+    "ingredients": [
+      "Овос 60 гр",
+      "Сүү 180 мл",
+      "Самрын тос 1 тбсп",
+      "Гүзээлзгэнэ 60 гр"
+    ],
+    "steps": [
+      "Саванд овос, сүүгээ хийнэ.",
+      "Шөнөжин хөргөгчинд байлгана.",
+      "Өглөө самрын тос, жимс нэмнэ."
+    ],
+    "nutrition": {
+      "protein": 15,
+      "carbs": 49,
+      "fat": 16,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "tofu-scramble",
+    "title": "Дүпү scramble",
+    "description": "Дүпү, ногоотой ургамлын гаралтай өглөөний хоол.",
+    "category": "Өглөөний хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 15,
+    "calories": 330,
+    "servings": 1,
+    "emoji": "🍽️",
+    "color": "from-emerald-200 to-teal-100",
+    "tags": [
+      "Vegan",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Дүпү 150 гр",
+      "Болгар чинжүү 1/2",
+      "Сонгино 1/4",
+      "Турмерик"
+    ],
+    "steps": [
+      "Ногоогоо хуурна.",
+      "Дүпүг буталж нэмнэ.",
+      "Турмерик, давсаар амтална."
+    ],
+    "nutrition": {
+      "protein": 20,
+      "carbs": 14,
+      "fat": 18,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "tuna-salad-bowl",
+    "title": "Туна салат аяга",
+    "description": "Туна, шанцайны навч, эрдэнэ шиштэй хурдан үдийн хоол.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 12,
+    "calories": 390,
+    "servings": 1,
+    "emoji": "🥗",
+    "color": "from-cyan-200 to-blue-100",
+    "tags": [
+      "Уураг",
+      "Хурдан"
+    ],
+    "ingredients": [
+      "Туна 120 гр",
+      "Шанцай 80 гр",
+      "Эрдэнэ шиш 60 гр",
+      "Олив тос 1 тбсп"
+    ],
+    "steps": [
+      "Ногоогоо угаана.",
+      "Туна, эрдэнэ шиштэй холино.",
+      "Олив тосоор амтална."
+    ],
+    "nutrition": {
+      "protein": 31,
+      "carbs": 18,
+      "fat": 17,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "beef-rice-bowl",
+    "title": "Үхрийн махтай бор будаа",
+    "description": "Бор будаа, үхрийн мах, ногоотой тэнцвэртэй хоол.",
+    "category": "Үдийн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 30,
+    "calories": 540,
+    "servings": 1,
+    "emoji": "🍛",
+    "color": "from-red-200 to-orange-100",
+    "tags": [
+      "Төмөр",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Үхрийн мах 150 гр",
+      "Бор будаа 120 гр",
+      "Лууван 1/2",
+      "Брокколи 80 гр"
+    ],
+    "steps": [
+      "Будаагаа чанана.",
+      "Махаа ногоотой хуурна.",
+      "Аягалж өгнө."
+    ],
+    "nutrition": {
+      "protein": 33,
+      "carbs": 49,
+      "fat": 19,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "lentil-soup",
+    "title": "Сэвэг зарамтай шөл",
+    "description": "Уураг, эслэг ихтэй дулаан үдийн шөл.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 35,
+    "calories": 320,
+    "servings": 2,
+    "emoji": "🍲",
+    "color": "from-yellow-200 to-lime-100",
+    "tags": [
+      "Vegan",
+      "Утаслаг"
+    ],
+    "ingredients": [
+      "Сэвэг зарам 120 гр",
+      "Лууван 1",
+      "Сонгино 1/2",
+      "Улаан лоолийн нухаш 2 тбсп"
+    ],
+    "steps": [
+      "Ногоогоо хуурна.",
+      "Зарамаа нэмээд буцалгана.",
+      "25 минут зөөлөн гал дээр болгоно."
+    ],
+    "nutrition": {
+      "protein": 17,
+      "carbs": 45,
+      "fat": 5,
+      "fiber": 14
+    }
+  },
+  {
+    "id": "chicken-caesar-light",
+    "title": "Хөнгөн Цезарь салат",
+    "description": "Тахиа, ромайн навч, тарагтай хөнгөн соустай.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 18,
+    "calories": 420,
+    "servings": 1,
+    "emoji": "🥬",
+    "color": "from-green-200 to-lime-100",
+    "tags": [
+      "Уураг",
+      "Салат"
+    ],
+    "ingredients": [
+      "Тахиа 130 гр",
+      "Ромайн 100 гр",
+      "Пармезан 15 гр",
+      "Тараг 2 тбсп"
+    ],
+    "steps": [
+      "Тахиагаа шарна.",
+      "Навчаа угааж бэлдэнэ.",
+      "Соусаа хольж бүгдийг нэгтгэнэ."
+    ],
+    "nutrition": {
+      "protein": 35,
+      "carbs": 14,
+      "fat": 21,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "turkey-sandwich",
+    "title": "Туркитай сэндвич",
+    "description": "Бүхэл үрийн талханд turkey, навчит ногоотой.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 10,
+    "calories": 370,
+    "servings": 1,
+    "emoji": "🥪",
+    "color": "from-amber-200 to-yellow-100",
+    "tags": [
+      "Хурдан",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Бүхэл үрийн талх 2",
+      "Turkey мах 90 гр",
+      "Навчит ногоо",
+      "Гич 1 цай"
+    ],
+    "steps": [
+      "Талхаа бага зэрэг шарна.",
+      "Орцуудаа давхарлана.",
+      "Хоёр хувааж өгнө."
+    ],
+    "nutrition": {
+      "protein": 27,
+      "carbs": 36,
+      "fat": 10,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "shrimp-noodle",
+    "title": "Сам хорхойтой гоймон",
+    "description": "Бүхэл үрийн гоймон, сам хорхой, ногоотой.",
+    "category": "Үдийн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 22,
+    "calories": 500,
+    "servings": 1,
+    "emoji": "🍜",
+    "color": "from-pink-200 to-orange-100",
+    "tags": [
+      "Далайн бүтээгдэхүүн",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Гоймон 80 гр",
+      "Сам хорхой 140 гр",
+      "Болгар чинжүү",
+      "Сармис"
+    ],
+    "steps": [
+      "Гоймонгоо чанана.",
+      "Сам хорхой, ногоогоо хуурна.",
+      "Гоймонтой хольж амтална."
+    ],
+    "nutrition": {
+      "protein": 32,
+      "carbs": 54,
+      "fat": 10,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "veggie-burrito-bowl",
+    "title": "Ногоотой burrito bowl",
+    "description": "Буурцаг, бор будаа, салсатай ургамлын гаралтай bowl.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 20,
+    "calories": 460,
+    "servings": 1,
+    "emoji": "🌮",
+    "color": "from-orange-200 to-red-100",
+    "tags": [
+      "Vegan",
+      "Эслэг"
+    ],
+    "ingredients": [
+      "Бор будаа 120 гр",
+      "Хар шош 100 гр",
+      "Салса 3 тбсп",
+      "Авокадо 1/4"
+    ],
+    "steps": [
+      "Будаагаа бэлдэнэ.",
+      "Шошоо халаана.",
+      "Бүгдийг аяганд хийж салса нэмнэ."
+    ],
+    "nutrition": {
+      "protein": 16,
+      "carbs": 67,
+      "fat": 12,
+      "fiber": 13
+    }
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "Өндөгтэй шарсан будаа",
+    "description": "Өчигдрийн будаагаар хийдэг хурдан үдийн хоол.",
+    "category": "Үдийн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 15,
+    "calories": 430,
+    "servings": 1,
+    "emoji": "🍚",
+    "color": "from-yellow-200 to-amber-100",
+    "tags": [
+      "Хурдан",
+      "Meal prep"
+    ],
+    "ingredients": [
+      "Будаа 150 гр",
+      "Өндөг 2",
+      "Ногоон вандуй 50 гр",
+      "Соя соус 1 тбсп"
+    ],
+    "steps": [
+      "Өндгөө хутгаж шарна.",
+      "Будаа, вандуйгаа нэмнэ.",
+      "Соя соусаар амталж хуурна."
+    ],
+    "nutrition": {
+      "protein": 17,
+      "carbs": 58,
+      "fat": 13,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "beef-stir-fry",
+    "title": "Үхрийн махан stir-fry",
+    "description": "Үхрийн мах, брокколи, чинжүүтэй оройн хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 28,
+    "calories": 520,
+    "servings": 2,
+    "emoji": "🥘",
+    "color": "from-red-200 to-amber-100",
+    "tags": [
+      "Уураг",
+      "Төмөр"
+    ],
+    "ingredients": [
+      "Үхрийн мах 260 гр",
+      "Брокколи 150 гр",
+      "Чинжүү 1",
+      "Соя соус 2 тбсп"
+    ],
+    "steps": [
+      "Махаа нимгэн хэрчинэ.",
+      "Ногоотой хамт хурдан хуурна.",
+      "Соя соусаар амтална."
+    ],
+    "nutrition": {
+      "protein": 39,
+      "carbs": 19,
+      "fat": 28,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "turkey-meatballs",
+    "title": "Turkey махан бөмбөлөг",
+    "description": "Turkey махан бөмбөлөг, улаан лоолийн соустай.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 35,
+    "calories": 470,
+    "servings": 2,
+    "emoji": "🍝",
+    "color": "from-rose-200 to-red-100",
+    "tags": [
+      "Уураг",
+      "Гэр бүлийн хоол"
+    ],
+    "ingredients": [
+      "Turkey таташ 300 гр",
+      "Өндөг 1",
+      "Овосны гурил 2 тбсп",
+      "Соус 200 мл"
+    ],
+    "steps": [
+      "Татшаа бөмбөлөг хэлбэрт оруулна.",
+      "Зууханд 20 минут жигнэнэ.",
+      "Соусанд 5 минут буцалгана."
+    ],
+    "nutrition": {
+      "protein": 41,
+      "carbs": 20,
+      "fat": 22,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "tofu-veggie-stew",
+    "title": "Дүпү ногооны рагу",
+    "description": "Дүпү, ногоотой амттай оройн vegan хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 24,
+    "calories": 390,
+    "servings": 2,
+    "emoji": "🍛",
+    "color": "from-emerald-200 to-lime-100",
+    "tags": [
+      "Vegan",
+      "Эслэг"
+    ],
+    "ingredients": [
+      "Дүпү 220 гр",
+      "Цукини 1",
+      "Лууван 1",
+      "Улаан лоолийн соус 150 мл"
+    ],
+    "steps": [
+      "Ногоогоо жижиглэнэ.",
+      "Дүпүг хуурч ногоо нэмнэ.",
+      "Соус хийж 10 минут жигнэнэ."
+    ],
+    "nutrition": {
+      "protein": 21,
+      "carbs": 30,
+      "fat": 14,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "baked-cod",
+    "title": "Зууханд болгосон цагаан загас",
+    "description": "Лимон, сармистай зөөлөн загасны оройн хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 22,
+    "calories": 410,
+    "servings": 2,
+    "emoji": "🐠",
+    "color": "from-sky-200 to-blue-100",
+    "tags": [
+      "Далайн бүтээгдэхүүн",
+      "Бага өөх"
+    ],
+    "ingredients": [
+      "Цагаан загас 300 гр",
+      "Лимон 1/2",
+      "Сармис 2 шүд",
+      "Ногоон шош 150 гр"
+    ],
+    "steps": [
+      "Загасаа амталж бэлдэнэ.",
+      "Зууханд 15 минут болгоно.",
+      "Ногоон шоштой хамт өгнө."
+    ],
+    "nutrition": {
+      "protein": 40,
+      "carbs": 14,
+      "fat": 15,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "chickpea-curry",
+    "title": "Нохойн хошуутай карри",
+    "description": "Нохойн хошуу, кокосын сүүтэй халуун ногоотой карри.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 30,
+    "calories": 500,
+    "servings": 2,
+    "emoji": "🍛",
+    "color": "from-yellow-200 to-orange-100",
+    "tags": [
+      "Vegan",
+      "Эслэг"
+    ],
+    "ingredients": [
+      "Нохойн хошуу 220 гр",
+      "Кокосын сүү 180 мл",
+      "Сонгино 1/2",
+      "Карри паст 1 тбсп"
+    ],
+    "steps": [
+      "Сонгиноо хуурна.",
+      "Карри паст, хошуугаа нэмнэ.",
+      "Кокосын сүү хийж зөөлөн буцалгана."
+    ],
+    "nutrition": {
+      "protein": 16,
+      "carbs": 49,
+      "fat": 22,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "stuffed-peppers",
+    "title": "Чихмэл болгар чинжүү",
+    "description": "Таташ, будаа, ногоотой амтат чихмэл.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 40,
+    "calories": 480,
+    "servings": 2,
+    "emoji": "🫑",
+    "color": "from-red-200 to-yellow-100",
+    "tags": [
+      "Гэр бүлийн хоол",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Болгар чинжүү 2",
+      "Таташ 220 гр",
+      "Будаа 100 гр",
+      "Соус 120 мл"
+    ],
+    "steps": [
+      "Чинжүүгээ дотрыг цэвэрлэнэ.",
+      "Таташ, будаагаа хольж чихнэ.",
+      "Зууханд 30 минут жигнэнэ."
+    ],
+    "nutrition": {
+      "protein": 30,
+      "carbs": 42,
+      "fat": 18,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "zucchini-noodle-chicken",
+    "title": "Цукини гоймон тахиатай",
+    "description": "Цукинигаар хийсэн хөнгөн оройн хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Хялбар",
+    "cookMinutes": 18,
+    "calories": 360,
+    "servings": 1,
+    "emoji": "🥒",
+    "color": "from-lime-200 to-emerald-100",
+    "tags": [
+      "Бага нүүрс ус",
+      "Уураг"
+    ],
+    "ingredients": [
+      "Тахиа 140 гр",
+      "Цукини 2",
+      "Песто 1 тбсп",
+      "Пармезан 10 гр"
+    ],
+    "steps": [
+      "Тахиагаа шарна.",
+      "Цукиниг гоймон хэлбэрт хэрчинэ.",
+      "Песто нэмээд хольж өгнө."
+    ],
+    "nutrition": {
+      "protein": 34,
+      "carbs": 12,
+      "fat": 18,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "miso-salmon-bowl",
+    "title": "Мисо хулдтай bowl",
+    "description": "Мисо амталсан хулд, будаа, ногоотой оройн хоол.",
+    "category": "Оройн хоол",
+    "difficulty": "Дунд",
+    "cookMinutes": 27,
+    "calories": 530,
+    "servings": 1,
+    "emoji": "🍣",
+    "color": "from-orange-200 to-rose-100",
+    "tags": [
+      "Омега-3",
+      "Тэнцвэртэй"
+    ],
+    "ingredients": [
+      "Хулд 160 гр",
+      "Бор будаа 120 гр",
+      "Өргөст хэмх",
+      "Мисо 1 тбсп"
+    ],
+    "steps": [
+      "Хулдаа мисогоор амтална.",
+      "Зууханд 14 минут болгоно.",
+      "Будаа, ногоотой аягалж өгнө."
+    ],
+    "nutrition": {
+      "protein": 35,
+      "carbs": 47,
+      "fat": 21,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "apple-peanut-slices",
+    "title": "Алим самрын тосоор",
+    "description": "Алим дээр самрын тос түрхсэн хурдан зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 5,
+    "calories": 190,
+    "servings": 1,
+    "emoji": "🍎",
+    "color": "from-red-200 to-amber-100",
+    "tags": [
+      "Хурдан",
+      "Эрчим хүч"
+    ],
+    "ingredients": [
+      "Алим 1",
+      "Самрын тос 1 тбсп",
+      "Шанцай"
+    ],
+    "steps": [
+      "Алимаа хэрчинэ.",
+      "Самрын тос түрхэнэ.",
+      "Шанцай цацна."
+    ],
+    "nutrition": {
+      "protein": 4,
+      "carbs": 24,
+      "fat": 9,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "Шарсан нохойн хошуу",
+    "description": "Шаржигнуур, уурагтай зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 25,
+    "calories": 170,
+    "servings": 2,
+    "emoji": "🫘",
+    "color": "from-yellow-200 to-orange-100",
+    "tags": [
+      "Vegan",
+      "Шаржигнуур"
+    ],
+    "ingredients": [
+      "Нохойн хошуу 200 гр",
+      "Олив тос 1 цай",
+      "Паприка",
+      "Давс"
+    ],
+    "steps": [
+      "Хошуугаа хатаана.",
+      "Амтлагчтай хольж тавина.",
+      "Зууханд 20 минут шарна."
+    ],
+    "nutrition": {
+      "protein": 8,
+      "carbs": 24,
+      "fat": 4,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "trail-mix",
+    "title": "Самар жимсний mix",
+    "description": "Самар, хатаасан жимсний аяллын зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 3,
+    "calories": 210,
+    "servings": 1,
+    "emoji": "🥜",
+    "color": "from-stone-200 to-yellow-100",
+    "tags": [
+      "Эрчим хүч",
+      "Portable"
+    ],
+    "ingredients": [
+      "Бүйлс 20 гр",
+      "Үзэм 15 гр",
+      "Хулууны үр 10 гр"
+    ],
+    "steps": [
+      "Орцуудаа хэмжинэ.",
+      "Саванд холино.",
+      "Шууд хэрэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 6,
+      "carbs": 16,
+      "fat": 14,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "veggie-sticks-hummus",
+    "title": "Ногооны савхан хумустай",
+    "description": "Лууван, өргөст хэмхийг хумустай идвэл маш хөнгөн.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 7,
+    "calories": 160,
+    "servings": 1,
+    "emoji": "🥕",
+    "color": "from-orange-200 to-lime-100",
+    "tags": [
+      "Эслэг",
+      "Vegan"
+    ],
+    "ingredients": [
+      "Лууван 1",
+      "Өргөст хэмх 1/2",
+      "Хумус 3 тбсп"
+    ],
+    "steps": [
+      "Ногоогоо савхан хэлбэрт зүснэ.",
+      "Хумусаа жижиг аягандаа хийнэ.",
+      "Хамт хэрэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 5,
+      "carbs": 17,
+      "fat": 8,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "protein-yogurt-cup",
+    "title": "Уурагтай иогурт аяга",
+    "description": "Иогурт, жимс, үртэй энгийн зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 4,
+    "calories": 180,
+    "servings": 1,
+    "emoji": "🥛",
+    "color": "from-violet-200 to-pink-100",
+    "tags": [
+      "Уураг",
+      "Пробиотик"
+    ],
+    "ingredients": [
+      "Грек иогурт 150 гр",
+      "Жимс 50 гр",
+      "Чиа үр 1 цай"
+    ],
+    "steps": [
+      "Иогуртаа аяганд хийнэ.",
+      "Жимс, үр нэмнэ.",
+      "Шууд хэрэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 15,
+      "carbs": 14,
+      "fat": 5,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "rice-cake-avocado",
+    "title": "Цагаан будааны хэвэг авокадотой",
+    "description": "Rice cake дээр авокадо түрхсэн хурдан зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 5,
+    "calories": 170,
+    "servings": 1,
+    "emoji": "🍘",
+    "color": "from-green-200 to-emerald-100",
+    "tags": [
+      "Хөнгөн",
+      "Эрүүл өөх"
+    ],
+    "ingredients": [
+      "Rice cake 2",
+      "Авокадо 1/3",
+      "Лимоны шүүс"
+    ],
+    "steps": [
+      "Авокадогоо нухна.",
+      "Rice cake дээр түрхэнэ.",
+      "Лимон дусаана."
+    ],
+    "nutrition": {
+      "protein": 3,
+      "carbs": 19,
+      "fat": 10,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "boiled-edamame",
+    "title": "Чанасан эдамаме",
+    "description": "Уураг, эслэг өндөртэй халуун зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 10,
+    "calories": 150,
+    "servings": 1,
+    "emoji": "🫛",
+    "color": "from-lime-200 to-green-100",
+    "tags": [
+      "Уураг",
+      "Vegan"
+    ],
+    "ingredients": [
+      "Эдамаме 150 гр",
+      "Давс бага зэрэг"
+    ],
+    "steps": [
+      "Эдамамег 6-7 минут чанана.",
+      "Шүүж гаргана.",
+      "Бага давс цацна."
+    ],
+    "nutrition": {
+      "protein": 13,
+      "carbs": 12,
+      "fat": 6,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "banana-oat-cookies",
+    "title": "Банан-овос жигнэмэг",
+    "description": "2-3 орцоор хийдэг чихэр багатай зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 20,
+    "calories": 140,
+    "servings": 4,
+    "emoji": "🍪",
+    "color": "from-yellow-200 to-amber-100",
+    "tags": [
+      "Meal prep",
+      "Чихэр багатай"
+    ],
+    "ingredients": [
+      "Банана 2",
+      "Овос 100 гр",
+      "Корица"
+    ],
+    "steps": [
+      "Бананаа нухна.",
+      "Овостой хольж хэлбэрлэнэ.",
+      "Зууханд 15 минут жигнэнэ."
+    ],
+    "nutrition": {
+      "protein": 3,
+      "carbs": 27,
+      "fat": 2,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "cheese-tomato-skewers",
+    "title": "Бяслаг улаан лоолийн шорлог",
+    "description": "Мини шорлог хэлбэрийн хөнгөхөн зууш.",
+    "category": "Зууш",
+    "difficulty": "Хялбар",
+    "cookMinutes": 8,
+    "calories": 160,
+    "servings": 2,
+    "emoji": "🧀",
+    "color": "from-rose-200 to-orange-100",
+    "tags": [
+      "Кальци",
+      "Хурдан"
+    ],
+    "ingredients": [
+      "Моцарелла 80 гр",
+      "Cherry улаан лооль 8",
+      "Базилик"
+    ],
+    "steps": [
+      "Орцуудаа шорлогт ээлжилж зүүнэ.",
+      "Базилик нэмнэ.",
+      "Шууд өгнө."
+    ],
+    "nutrition": {
+      "protein": 10,
+      "carbs": 5,
+      "fat": 11,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "dark-choco-strawberry",
+    "title": "Хар шоколадтай гүзээлзгэнэ",
+    "description": "Хар шоколаданд дүрсэн жимстэй амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 12,
+    "calories": 190,
+    "servings": 2,
+    "emoji": "🍫",
+    "color": "from-rose-200 to-pink-100",
+    "tags": [
+      "Антиоксидант",
+      "Хөнгөн"
+    ],
+    "ingredients": [
+      "Гүзээлзгэнэ 150 гр",
+      "Хар шоколад 50 гр"
+    ],
+    "steps": [
+      "Шоколадыг хайлуулна.",
+      "Жимсээ дүрнэ.",
+      "Хөргөөд өгнө."
+    ],
+    "nutrition": {
+      "protein": 3,
+      "carbs": 23,
+      "fat": 10,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "banana-nice-cream",
+    "title": "Банан nice cream",
+    "description": "Хөлдөөсөн бананаар хийсэн сүүн бүтээгдэхүүнгүй амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 7,
+    "calories": 170,
+    "servings": 1,
+    "emoji": "🍌",
+    "color": "from-yellow-200 to-amber-100",
+    "tags": [
+      "Vegan",
+      "Чихэргүй"
+    ],
+    "ingredients": [
+      "Хөлдөөсөн банана 2",
+      "Какао 1 цай",
+      "Ваниль"
+    ],
+    "steps": [
+      "Бананаа blender-д бутлана.",
+      "Какао, ваниль нэмнэ.",
+      "Шууд сервлэнэ."
+    ],
+    "nutrition": {
+      "protein": 2,
+      "carbs": 36,
+      "fat": 1,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "chia-fruit-cup",
+    "title": "Жимстэй чиа аяга",
+    "description": "Чиа, жимсний давхаргатай хөнгөн амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 6,
+    "calories": 210,
+    "servings": 1,
+    "emoji": "🍓",
+    "color": "from-fuchsia-200 to-violet-100",
+    "tags": [
+      "Омега-3",
+      "Утаслаг"
+    ],
+    "ingredients": [
+      "Чиа 2 тбсп",
+      "Сүү 140 мл",
+      "Жимс 80 гр"
+    ],
+    "steps": [
+      "Чиагаа дэвтээнэ.",
+      "Жимстэй давхарлана.",
+      "Хөргөөд өгнө."
+    ],
+    "nutrition": {
+      "protein": 7,
+      "carbs": 24,
+      "fat": 9,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "oat-apple-crumble",
+    "title": "Алимтай овос crumble",
+    "description": "Алим, овосоор хийсэн дулаан амттан.",
+    "category": "Амттан",
+    "difficulty": "Дунд",
+    "cookMinutes": 30,
+    "calories": 260,
+    "servings": 2,
+    "emoji": "🍏",
+    "color": "from-green-200 to-yellow-100",
+    "tags": [
+      "Эслэг",
+      "Гэрийн амттан"
+    ],
+    "ingredients": [
+      "Алим 2",
+      "Овос 60 гр",
+      "Зөгийн бал 1 тбсп",
+      "Шанцай"
+    ],
+    "steps": [
+      "Алимаа хэрчиж савлана.",
+      "Овос, балтай дээрээс нь тараана.",
+      "Зууханд 20 минут жигнэнэ."
+    ],
+    "nutrition": {
+      "protein": 4,
+      "carbs": 49,
+      "fat": 6,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "cocoa-avocado-mousse",
+    "title": "Авокадо какао mousse",
+    "description": "Авокадо, какаотой зөөлөн бүтэцтэй амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 8,
+    "calories": 230,
+    "servings": 2,
+    "emoji": "🥑",
+    "color": "from-emerald-200 to-lime-100",
+    "tags": [
+      "Эрүүл өөх",
+      "Сүүнгүй"
+    ],
+    "ingredients": [
+      "Авокадо 1",
+      "Какао 2 тбсп",
+      "Бал 1 тбсп",
+      "Сүү 40 мл"
+    ],
+    "steps": [
+      "Бүх орцоо blender-д хийнэ.",
+      "Жигд болтол нь бутлана.",
+      "Хөргөөд өгнө."
+    ],
+    "nutrition": {
+      "protein": 4,
+      "carbs": 21,
+      "fat": 14,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "baked-pear-cinnamon",
+    "title": "Шанцайт лийр",
+    "description": "Зууханд жигнэсэн лийртэй хөнгөн амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 22,
+    "calories": 180,
+    "servings": 2,
+    "emoji": "🍐",
+    "color": "from-amber-200 to-orange-100",
+    "tags": [
+      "Хөнгөн",
+      "Жимсний амттан"
+    ],
+    "ingredients": [
+      "Лийр 2",
+      "Шанцай",
+      "Зөгийн бал 1 цай"
+    ],
+    "steps": [
+      "Лийрээ 2 хуваана.",
+      "Шанцай, бал цацна.",
+      "Зууханд 18 минут жигнэнэ."
+    ],
+    "nutrition": {
+      "protein": 1,
+      "carbs": 39,
+      "fat": 1,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "protein-brownie-bites",
+    "title": "Уурагтай brownie bites",
+    "description": "Какао, овос, уурагтай жижиг амттан.",
+    "category": "Амттан",
+    "difficulty": "Дунд",
+    "cookMinutes": 25,
+    "calories": 220,
+    "servings": 4,
+    "emoji": "🧁",
+    "color": "from-stone-200 to-rose-100",
+    "tags": [
+      "Уураг",
+      "Meal prep"
+    ],
+    "ingredients": [
+      "Овос 80 гр",
+      "Какао 20 гр",
+      "Өндөг 1",
+      "Тараг 80 гр"
+    ],
+    "steps": [
+      "Орцуудаа холино.",
+      "Хэвэнд хийж жигнэнэ.",
+      "Хөргөөд жижиглэнэ."
+    ],
+    "nutrition": {
+      "protein": 10,
+      "carbs": 27,
+      "fat": 8,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "mango-yogurt-pops",
+    "title": "Манго иогурт popsicle",
+    "description": "Манго, иогуртаар хийсэн хөлдөөсөн амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 10,
+    "calories": 160,
+    "servings": 3,
+    "emoji": "🥭",
+    "color": "from-yellow-200 to-orange-100",
+    "tags": [
+      "Хөргөөсөн",
+      "Зуны амттан"
+    ],
+    "ingredients": [
+      "Манго 180 гр",
+      "Иогурт 150 гр",
+      "Бал 1 цай"
+    ],
+    "steps": [
+      "Орцуудаа blender-д холино.",
+      "Хэвэнд хийж хөлдөөнө.",
+      "3-4 цагийн дараа хэрэглэнэ."
+    ],
+    "nutrition": {
+      "protein": 6,
+      "carbs": 28,
+      "fat": 3,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "date-cocoa-truffles",
+    "title": "Огноо какао truffle",
+    "description": "Огноо, самартай элсэн чихэргүй бөмбөлөг амттан.",
+    "category": "Амттан",
+    "difficulty": "Хялбар",
+    "cookMinutes": 15,
+    "calories": 140,
+    "servings": 8,
+    "emoji": "🍬",
+    "color": "from-amber-200 to-stone-100",
+    "tags": [
+      "Чихэргүй",
+      "Эрчим хүч"
+    ],
+    "ingredients": [
+      "Огноо 180 гр",
+      "Бүйлс 70 гр",
+      "Какао 2 тбсп"
+    ],
+    "steps": [
+      "Огноо, бүйлсийг бутлана.",
+      "Бөмбөлөг хэлбэрт оруулна.",
+      "Какаонд өнхрүүлнэ."
+    ],
+    "nutrition": {
+      "protein": 3,
+      "carbs": 19,
+      "fat": 6,
+      "fiber": 3
+    }
+  }
+]
